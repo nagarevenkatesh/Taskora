@@ -381,14 +381,6 @@ Tests:       28 passed, 28 total
 Snapshots:   0 total
 Time:        ~2.5s
 ```
-
----
-
-## Screenshots
-
-<!-- Add application screenshots here -->
-*(Add screenshots of Login, Registration, Dashboard, Filter Bar, and Task Modal here)*
-
 ---
 
 ## Future Improvements
@@ -400,7 +392,3 @@ Time:        ~2.5s
 - [ ] **Data Export**: Export task lists and statistics to CSV and PDF formats.
 
 ---
-
-## License
-
-This project is open source and available under the [ISC License](LICENSE).
